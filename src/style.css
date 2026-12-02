@@ -1,0 +1,132 @@
+:root {
+  /* Paleta romántica y navideña */
+  --bg-deep: #18080e;
+  --bg-wine: #2c0d18;
+  --bg-pine: #11261f;
+  --surface-card: rgba(44, 15, 25, 0.78);
+  --surface-parchment: #fff8f1;
+  --surface-parchment-2: #faebd7;
+
+  --gold-light: #ffe3a3;
+  --gold-main: #dfb165;
+  --gold-deep: #a57732;
+
+  --rose-soft: #f5b8c2;
+  --rose-main: #d96b7e;
+  --crimson: #8f1d32;
+  --pine-accent: #275845;
+
+  --text-light: #fff6ee;
+  --text-muted: #d9bfc3;
+  --text-ink: #3b1721;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --shadow-warm: 0 20px 50px rgba(8, 2, 5, 0.65);
+  --glow-gold: 0 0 28px rgba(223, 177, 101, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-deep);
+  color: var(--text-light);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(143, 29, 50, 0.38), transparent 46%),
+    radial-gradient(circle at 82% 18%, rgba(39, 88, 69, 0.35), transparent 44%),
+    radial-gradient(circle at 50% 85%, rgba(223, 177, 101, 0.14), transparent 55%),
+    linear-gradient(160deg, #16070d 0%, #260b15 48%, #101f19 100%);
+  background-attachment: fixed;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Animaciones globales */
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 227, 163, 0.38), 0 10px 26px rgba(0, 0, 0, 0.38);
+  }
+  50% {
+    box-shadow: 0 0 24px 4px rgba(255, 227, 163, 0.5), 0 12px 30px rgba(0, 0, 0, 0.45);
+  }
+}
+
+@keyframes shakeGentle {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px) rotate(-1.2deg);
+  }
+  40% {
+    transform: translateX(6px) rotate(1.2deg);
+  }
+  60% {
+    transform: translateX(-4px) rotate(-0.8deg);
+  }
+  80% {
+    transform: translateX(4px) rotate(0.8deg);
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+/* Scrollbar sutil */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #18080e;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(223, 177, 101, 0.35);
+  border
