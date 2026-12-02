@@ -10,13 +10,16 @@ const props = defineProps({
 
 const emit = defineEmits(['close'])
 
-const COUPON_STORAGE_KEY = 'advent_redeemed_coupons_final_2026'
-const LEGACY_COUPON_KEY = 'advent_redeemed_coupons_2026'
+const COUPON_STORAGE_KEY = 'advent_redeemed_coupons_live_2026'
+const LEGACY_COUPON_KEYS = [
+  'advent_redeemed_coupons_2026',
+  'advent_redeemed_coupons_final_2026',
+]
 const redeemedCoupons = ref([])
 
 function loadRedeemedCoupons() {
   try {
-    localStorage.removeItem(LEGACY_COUPON_KEY)
+    LEGACY_COUPON_KEYS.forEach((key) => localStorage.removeItem(key))
     const raw = localStorage.getItem(COUPON_STORAGE_KEY)
     const parsed = raw ? JSON.parse(raw) : []
     return Array.isArray(parsed) ? parsed : []
