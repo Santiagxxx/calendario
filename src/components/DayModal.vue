@@ -187,11 +187,6 @@ onUnmounted(() => {
           </a>
         </div>
 
-        <div v-if="dayItem.hint" class="placeholder-box">
-          <span class="placeholder-icon" aria-hidden="true">✨</span>
-          <p class="placeholder-text">{{ dayItem.hint }}</p>
-        </div>
-
         <button type="button" class="done-btn" @click="emit('close')">
           Guardar en el corazón ♥
         </button>
@@ -205,10 +200,12 @@ onUnmounted(() => {
   position: fixed;
   inset: 0;
   z-index: 50;
-  display: grid;
-  place-items: center;
-  padding: 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 3rem 1rem 1.5rem;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   background: rgba(12, 4, 8, 0.78);
   backdrop-filter: blur(8px);
 }
@@ -216,7 +213,7 @@ onUnmounted(() => {
 .letter-card {
   position: relative;
   width: min(490px, 100%);
-  margin: 2rem auto;
+  margin: auto;
   padding: 2.5rem 1.75rem 1.85rem;
   border-radius: 26px;
   text-align: center;
@@ -518,30 +515,6 @@ onUnmounted(() => {
   transform: translateY(-1px);
 }
 
-/* Caja de nota editable */
-.placeholder-box {
-  margin-top: 1.15rem;
-  padding: 0.72rem 0.95rem;
-  border-radius: 14px;
-  background: rgba(217, 107, 126, 0.09);
-  border: 1px dashed rgba(143, 29, 50, 0.26);
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  text-align: left;
-}
-
-.placeholder-icon {
-  flex-shrink: 0;
-}
-
-.placeholder-text {
-  margin: 0;
-  font-size: 0.77rem;
-  line-height: 1.45;
-  color: #6b3442;
-}
-
 .done-btn {
   margin-top: 1.25rem;
   padding: 0.8rem 1.5rem;
@@ -580,5 +553,29 @@ onUnmounted(() => {
 .modal-fade-leave-to .letter-card {
   transform: translateY(14px) scale(0.95);
   opacity: 0;
+}
+
+@media (max-width: 520px) {
+  .modal-backdrop {
+    padding: 2.85rem 0.85rem 1.4rem;
+  }
+
+  .letter-card {
+    padding: 2.3rem 1.2rem 1.55rem;
+    border-radius: 22px;
+  }
+
+  .polaroid-frame {
+    width: min(295px, 100%);
+    transform: rotate(-0.6deg);
+  }
+
+  .polaroid-img {
+    max-height: 44dvh;
+  }
+
+  .media-player-card {
+    padding: 0.75rem 0.85rem;
+  }
 }
 </style>
