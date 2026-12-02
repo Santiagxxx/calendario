@@ -1,10 +1,12 @@
 import { computed, ref } from 'vue'
 import { ADVENT_CONFIG } from '../data/days'
 
-const STORAGE_KEY = `advent_opened_days_${ADVENT_CONFIG.targetYear}`
+const STORAGE_KEY = `advent_opened_days_final_${ADVENT_CONFIG.targetYear}`
+const LEGACY_STORAGE_KEY = `advent_opened_days_${ADVENT_CONFIG.targetYear}`
 
 function loadOpenedDays() {
   try {
+    localStorage.removeItem(LEGACY_STORAGE_KEY)
     const raw = localStorage.getItem(STORAGE_KEY)
     if (!raw) return []
     const parsed = JSON.parse(raw)
