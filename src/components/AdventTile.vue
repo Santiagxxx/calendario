@@ -460,4 +460,29 @@ function handleClick() {
   color: var(--gold-light);
   opacity: 0.92;
 }
+
+@media (max-width: 560px) {
+  .tile-interior {
+    padding: 0.6rem 0.55rem;
+    gap: 0.18rem;
+  }
+
+  .interior-day {
+    font-size: 1.48rem;
+  }
+
+  .interior-title {
+    font-size: 0.72rem;
+    line-height: 1.22;
+  }
+
+  .tile-door {
+    padding: 0.65rem 0.72rem;
+  }
+
+  .size-wide .door-ribbon,
+  .size-featured .door-ribbon {
+    inset: 6px;
+  }
+}
 </style>

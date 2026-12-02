@@ -55,4 +55,7 @@ function toggleSound() {
 .app-root {
   position: relative;
   min-height: 100vh;
-  min-heigh
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+</style>

@@ -701,4 +701,45 @@ function handleEnter() {
     gap: 1.05rem;
   }
 
-  .porch-s
+  .porch-stage {
+    padding: 1.2rem 2.1rem 0.5rem;
+    max-width: 100%;
+  }
+
+  .door-arch {
+    width: clamp(216px, 60vw, 258px);
+    height: clamp(315px, 47dvh, 376px);
+  }
+
+  .wreath {
+    transform: scale(0.84);
+  }
+
+  .door-plaque {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.72rem;
+    text-align: center;
+  }
+
+  .wood-inset {
+    height: clamp(54px, 9.5vh, 76px);
+  }
+
+  .lantern {
+    transform: scale(0.76);
+  }
+
+  .lantern-left {
+    left: 2px;
+  }
+
+  .lantern-right {
+    right: 2px;
+  }
+
+  .enter-pill {
+    padding: 0.78rem 1.3rem;
+    font-size: 0.9rem;
+  }
+}
+</style>

@@ -273,4 +273,13 @@ function handleLockedClick(item) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-auto-rows: 146px;
     gap: 0.68rem;
-    p
+    padding: 0.82rem;
+    border-radius: 20px;
+  }
+
+  .love-toast {
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    font-size: 0.86rem;
+  }
+}
+</style>

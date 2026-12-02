@@ -129,4 +129,8 @@ a {
 }
 ::-webkit-scrollbar-thumb {
   background: rgba(223, 177, 101, 0.35);
-  border
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(223, 177, 101, 0.55);
+}
